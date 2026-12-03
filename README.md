@@ -1,22 +1,40 @@
+<div align="center">
+
 # Fariborz Aref
 
-**Computational sociology · Global inequality · Mixed-methods research**
+**Comparative sociology · Global inequality · Research methods**
 
-I study how institutions, labor markets, and public policy shape inequality across societies. My work connects comparative sociology and statistical modeling with fieldwork and community development.
+[Personal website](https://fariborzaref.com) &nbsp;·&nbsp; [Interactive research labs](https://fariborzaref.github.io/) &nbsp;·&nbsp; [ORCID](https://orcid.org/0000-0001-6622-1824)
 
-[Personal website](https://fariborzaref.com) · [Interactive labs](https://fariborzaref.github.io/) · [ORCID](https://orcid.org/0000-0001-6622-1824)
+</div>
 
-## Research code and resources
+## How institutions shape inequality
 
-- [**Quantitative Society Lab**](https://github.com/fariborzaref/QuantitativeSocietyLab) · Longitudinal models, generalized estimating equations, and reproducible statistical workflows.
-- [**Qualitative Society Lab**](https://github.com/fariborzaref/QualitativeSocietyLab) · Thematic and discourse analysis, institutional research, and NVivo coding.
-- [**Computational Sociology Hub**](https://github.com/fariborzaref/ComputationalSociologyHub) · Text mining, networks, simulation, and machine learning.
+> How do societies turn the same economic shock into different distributions of risk and opportunity?
+
+I study how welfare regimes, labor markets, and public policy shape inequality across countries and over time. I use cross-national data and longitudinal models to trace these patterns, and draw on qualitative research and community development to examine how institutional decisions play out locally.
 
 ## Selected publications
 
-- *From Recession to Pandemic: Evolving Inequalities in OECD Countries through a Two-Decade Analysis of Socio-Economic Impacts.* **Comparative Sociology**, 2024. [DOI](https://doi.org/10.1163/15691330-bja10103)
-- *Analyzing Inequalities: A Multifaceted Perspective of OECD Welfare Regimes during the Great Recession and the Pandemic.* **International Review of Economics**, 2024. [DOI](https://doi.org/10.1007/s12232-024-00448-9)
-- *Research Productivity in Rehabilitation, Disability, and Allied Health Programs.* **Rehabilitation Research, Policy, and Education**, 2017. [DOI](https://doi.org/10.1891/2168-6653.31.3.194)
+**[From Recession to Pandemic: Evolving Inequalities in OECD Countries through a Two-Decade Analysis of Socio-Economic Impacts.](https://doi.org/10.1163/15691330-bja10103)**  
+*Comparative Sociology* · 2024
+
+**[Analyzing Inequalities: A Multifaceted Perspective of OECD Welfare Regimes during the Great Recession and the Pandemic.](https://doi.org/10.1007/s12232-024-00448-9)**  
+*International Review of Economics* · 2024
+
+**[Research Productivity in Rehabilitation, Disability, and Allied Health Programs.](https://doi.org/10.1891/2168-6653.31.3.194)**  
+*Rehabilitation Research, Policy, and Education* · 2017
+
+## Open research labs
+
+[**Quantitative Society Lab**](https://github.com/fariborzaref/QuantitativeSocietyLab)  
+Longitudinal models, generalized estimating equations, and reproducible statistical workflows.
+
+[**Qualitative Society Lab**](https://github.com/fariborzaref/QualitativeSocietyLab)  
+Thematic and discourse analysis, institutional research, and NVivo coding.
+
+[**Computational Sociology Hub**](https://github.com/fariborzaref/ComputationalSociologyHub)  
+Text mining, network analysis, simulation, and machine learning.
 
 <details>
 <summary>Research interests, methods, and teaching</summary>
