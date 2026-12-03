@@ -1,32 +1,27 @@
-<div align="center">
-
 # Fariborz Aref
 
-[Website](https://fariborzaref.com) · [Labs](https://fariborzaref.github.io/)
+**Computational sociology · Global inequality · Mixed-methods research**
 
-[Profile](#profile) · [Research](#research) · [Methods](#methods) · [Repositories](#research-repositories)<br>
-[Publications](#selected-publications) · [Teaching](#teaching) · [Open Science](#open-science-and-reproducibility)
+I study how institutions, labor markets, and public policy shape inequality across societies. My work connects comparative sociology and statistical modeling with fieldwork and community development.
 
-</div>
+[Personal website](https://fariborzaref.com) · [Interactive labs](https://fariborzaref.github.io/) · [ORCID](https://orcid.org/0000-0001-6622-1824)
 
----
+## Research code and resources
 
-## Profile
+- [**Quantitative Society Lab**](https://github.com/fariborzaref/QuantitativeSocietyLab) · Longitudinal models, generalized estimating equations, and reproducible statistical workflows.
+- [**Qualitative Society Lab**](https://github.com/fariborzaref/QualitativeSocietyLab) · Thematic and discourse analysis, institutional research, and NVivo coding.
+- [**Computational Sociology Hub**](https://github.com/fariborzaref/ComputationalSociologyHub) · Text mining, networks, simulation, and machine learning.
 
-I study how social structure produces inequality, mobility, and institutional change across time and place—and how evidence becomes explanation.
+## Selected publications
 
-My work brings together two traditions that rarely meet:
+- *From Recession to Pandemic: Evolving Inequalities in OECD Countries through a Two-Decade Analysis of Socio-Economic Impacts.* **Comparative Sociology**, 2024. [DOI](https://doi.org/10.1163/15691330-bja10103)
+- *Analyzing Inequalities: A Multifaceted Perspective of OECD Welfare Regimes during the Great Recession and the Pandemic.* **International Review of Economics**, 2024. [DOI](https://doi.org/10.1007/s12232-024-00448-9)
+- *Research Productivity in Rehabilitation, Disability, and Allied Health Programs.* **Rehabilitation Research, Policy, and Education**, 2017. [DOI](https://doi.org/10.1891/2168-6653.31.3.194)
 
-- The **macro structure** of inequality: Marx, Weber, Durkheim, and the comparative sociology that followed.
-- The **community systems** that absorb it.
+<details>
+<summary>Research interests, methods, and teaching</summary>
 
-I move between them, combining sociological theory with computational, quantitative, and qualitative analysis.
-
-> One principle runs through all of it: good social science should make complex realities more visible, more explainable, and more accountable.
-
----
-
-## Research
+### Research
 
 My work centers on the relationship between **structure, evidence, and explanation** in social inquiry.
 
@@ -40,9 +35,7 @@ My work centers on the relationship between **structure, evidence, and explanati
 - Computational and mixed-methods approaches to social evidence
 - Research design in the age of artificial intelligence
 
----
-
-## Methods
+### Methods
 
 I treat methods as instruments of explanation, not decoration — the discipline that turns observation into defensible claims.
 
@@ -52,40 +45,13 @@ I treat methods as instruments of explanation, not decoration — the discipline
 
 **Software** — `R` · `Python` · `Stata` · `SPSS` · `NVivo` · `SQL` · `LaTeX` · `Git`
 
-<details>
-<summary><b>Technical toolchain</b></summary>
-
-<br/>
+#### Technical toolchain
 
 **R workflows** — `tidyverse` · `data.table` · `ggplot2` · `lme4` · `lmerTest` · `lavaan` · `semTools` · `geepack` · `plm` · `fixest` · `performance` · `broom.mixed` · `quanteda` · `igraph` · `ggraph` · `psych` · `janitor` · `patchwork`
 
 **Reproducibility** — structured project folders · codebooks and metadata · version-controlled scripts · replication files · documented analytic decisions · transparent diagnostics.
 
-</details>
-
----
-
-## Research Repositories
-
-| Repository | Focus |
-|---|---|
-| [QuantitativeSocietyLab](https://github.com/fariborzaref/QuantitativeSocietyLab) | Statistical modeling, GEE frameworks, longitudinal models, quantitative pipelines |
-| [QualitativeSocietyLab](https://github.com/fariborzaref/QualitativeSocietyLab) | Thematic, discourse, institutional, and NVivo-supported research |
-| [ComputationalSociologyHub](https://github.com/fariborzaref/ComputationalSociologyHub) | Text mining, networks, simulation, machine learning, computational social science |
-
----
-
-## Selected Publications
-
-- *From Recession to Pandemic: Evolving Inequalities in OECD Countries through a Two-Decade Analysis of Socio-Economic Impacts.* **Comparative Sociology**, 2024. [DOI](https://doi.org/10.1163/15691330-bja10103)
-- *Analyzing Inequalities: A Multifaceted Perspective of OECD Welfare Regimes during the Great Recession and the Pandemic.* **International Review of Economics**, 2024. [DOI](https://doi.org/10.1007/s12232-024-00448-9)
-- *Research Productivity in Rehabilitation, Disability, and Allied Health Programs.* **Rehabilitation Research, Policy, and Education**, 2017. [DOI](https://doi.org/10.1891/2168-6653.31.3.194)
-
-Full record on [ORCID](https://orcid.org/0000-0001-6622-1824).
-
----
-
-## Teaching
+### Teaching
 
 I teach students to move from question to evidence, from evidence to analysis, and from analysis to explanation — with methodological judgment at the center.
 
@@ -93,17 +59,13 @@ I teach students to move from question to evidence, from evidence to analysis, a
 
 In an age of generated answers, I focus on the distinction that still matters most: between an answer and a *defensible* one.
 
----
-
-## Open Science & Reproducibility
+### Open Science & Reproducibility
 
 My repositories are built around transparent, reusable workflows — clear questions, documented data decisions, codebooks and metadata, version-controlled scripts, replicable models, and interpretable use of computational tools.
 
 The aim is not only to produce results, but to make the path from evidence to explanation visible.
 
----
-
-## Conceptual Architecture
+### Conceptual Architecture
 
 ```mermaid
 flowchart LR
@@ -129,3 +91,4 @@ flowchart LR
     G --> P[Policy & Public Relevance]
 ```
 
+</details>
