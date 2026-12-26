@@ -26,7 +26,7 @@ I study how welfare regimes, labor markets, and public policy shape inequality a
 | Degree | Institution | Focus |
 |--------|-------------|-------|
 | **PhD** | University of Oklahoma | Sociology · Social Inequality & Transnational Sociology |
-| **PhD** | Universiti Putra Malaysia | Community Development · Capacity Building & Sustainable Development |
+| **PhD** | Putra University | Community Development · Capacity Building & Sustainable Development |
 | **MA** | University of Connecticut | Survey Research |
 
 **Recognition**
