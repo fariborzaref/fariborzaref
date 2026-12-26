@@ -19,7 +19,7 @@ I study how welfare regimes, labor markets, and public policy shape inequality a
 ## Education
 
 - **PhD, Sociology** — University of Oklahoma  
-- **PhD, Community Development** — Universiti Putra Malaysia  
+- **PhD, Community Development** — Putra University  
 - **MA, Survey Research** — University of Connecticut  
 
 Ranked among the top two researchers worldwide in capacity building (ScholarGPS, 2025).
